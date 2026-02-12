@@ -1,0 +1,52 @@
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 20px;
+    background-color: transparent;
+}
+
+.polaroid {
+    background: white;
+    padding: 15px 15px 40px 15px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    transform: rotate(-2deg);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 280px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.polaroid:nth-child(even) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(3n) {
+    transform: rotate(-3deg);
+}
+
+.polaroid:hover {
+    transform: scale(1.05) rotate(0deg) !important;
+    box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.polaroid img {
+    width: 100%;
+    height: auto;
+    /* Maintains aspect ratio */
+    aspect-ratio: 1 / 1;
+    /* Makes the image area square-ish for that polaroid look, or remove to keep original */
+    object-fit: cover;
+    display: block;
+    filter: sepia(20%);
+    /* Slight vintage look */
+}
+
+.polaroid .caption {
+    font-family: 'DancingScript', cursive;
+    font-size: 1.8rem;
+    color: #444;
+    margin-top: 15px;
+}

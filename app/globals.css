@@ -1,0 +1,17 @@
+@import './styles/main.css';
+@import './styles/font.css';
+
+* {
+    box-sizing: border-box;
+      font-family: 'DancingScript';
+}
+
+body {
+    margin: 0;
+    padding: 0;;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
